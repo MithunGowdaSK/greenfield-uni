@@ -1,0 +1,25 @@
+packages:
+  "framer-motion": "For page transitions and scroll-triggered animations"
+  "lucide-react": "For UI icons"
+
+images:
+  - path: "artifacts/college-website/public/images/hero-campus.png"
+    description: "A wide majestic shot of a modern college campus building with a clock tower, bright blue sky, sunny day, professional architectural photography"
+    aspect_ratio: "16:9"
+  - path: "artifacts/college-website/public/images/library.png"
+    description: "Interior of a large modern university library, rows of books, students studying at wooden tables, bright natural light coming through large windows"
+    aspect_ratio: "16:9"
+  - path: "artifacts/college-website/public/images/laboratory.png"
+    description: "A high-tech engineering laboratory with modern equipment, computers, and robotics"
+    aspect_ratio: "16:9"
+  - path: "artifacts/college-website/public/images/students.png"
+    description: "A diverse group of college students walking and talking on a sunny green campus lawn, carrying backpacks, happy and smiling"
+    aspect_ratio: "16:9"
+  - path: "artifacts/college-website/public/images/graduation.png"
+    description: "A large graduation ceremony outdoors, silhouette of students throwing caps in the air against a blue sky, celebratory atmosphere"
+    aspect_ratio: "16:9"
+
+notes:
+  - Using wouter for routing.
+  - No backend is required, all data is hardcoded in src/data.
+  - Academic blue and white theme applied.

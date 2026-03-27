@@ -1,0 +1,81 @@
+Create a multi-page college website with the following structure:
+
+PAGES:
+
+1. Home Page:
+- Navbar (Logo, Home, Departments, Academics, Admissions, Placements, Contact, Apply Now button)
+- Hero Section (College name, tagline, short intro, Apply Now, Download Brochure)
+- About Preview (short description + Learn More button)
+- Departments Overview (grid of department cards with name, short description, View Details button)
+- Academics Highlight (programs + View Curriculum button)
+- Placements Section (stats: highest package, average package, recruiters)
+- Campus Life Preview (images + short text)
+- Testimonials (alumni/recruiters)
+- Footer (links, contact info, social media)
+
+2. Departments Page:
+- Search Bar (search departments)
+- Filter Options (Engineering, Management, etc.)
+- Department List (grid of cards: name, description, Explore button)
+
+3. Department Detail Page:
+- Header (Department name + banner image)
+- About Section (about, vision, mission)
+- Programs Offered (list of programs)
+- Curriculum Section (semester-wise subjects + Download PDF button)
+- Faculty Section (cards: photo, name, qualification)
+- Labs & Facilities (images + description)
+- Research & Achievements
+- Contact Section (HOD name, email, phone)
+
+4. Academics Page:
+- Programs List (B.Tech, MBA, etc.)
+- Curriculum Table (semester-wise structure)
+- Download Syllabus section
+- Course Outcomes & Program Outcomes
+- Academic Calendar
+
+5. Admissions Page:
+- Eligibility Criteria
+- Courses Offered
+- Admission Process (step-by-step)
+- Important Dates
+- Apply Now button
+
+6. Placements Page:
+- Placement Statistics (highest, average package)
+- Recruiters (logos)
+- Student Success Stories
+- Training Programs
+
+7. Research Page:
+- Research Areas
+- Projects
+- Publications
+- Labs
+
+8. Campus Life Page:
+- Clubs & Activities
+- Events
+- Hostel & Facilities
+- Sports
+
+9. Alumni Page:
+- Alumni Stories
+- Achievements
+
+10. Contact Page:
+- Contact Form
+- Location Map
+- Email, Phone, Address
+
+DESIGN:
+- Clean, modern, professional academic style
+- Blue and white color palette
+- Responsive design
+- Clear typography and spacing
+
+FEATURES:
+- Search functionality for departments
+- Call-to-action buttons (Apply Now, Download Brochure)
+- Easy navigation with sticky navbar
